@@ -1,0 +1,1 @@
+Welcome to the sample wiki! Here we will learn more about understanding how programming language is communicated to create and update software. Being part of the health informatics program allows you to touch on the programming side of healthcare.
